@@ -1,8 +1,19 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
 .venv/
 __pycache__/
-*.py[cod]
-.env
-.pytest_cache/
-.coverage
-.vscode/
-.front_end_learning/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# ChromaDB
+data/chroma_db/
+
+# Logs
+*.log
