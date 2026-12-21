@@ -1,0 +1,134 @@
+[
+    {
+        "file_name": "imd_flood_dos_donts.pdf",
+        "documents_loaded": 3,
+        "total_characters": 3943,
+        "inspection_file": "data\\processed\\imd_flood_dos_donts.md",
+        "pages": [
+            {
+                "page_number": 1,
+                "characters": 1261,
+                "method": "PyPDFLoader",
+                "quality_flags": []
+            },
+            {
+                "page_number": 2,
+                "characters": 1209,
+                "method": "PyPDFLoader",
+                "quality_flags": []
+            },
+            {
+                "page_number": 3,
+                "characters": 1473,
+                "method": "PyPDFLoader",
+                "quality_flags": []
+            }
+        ],
+        "status": "SUCCESS"
+    },
+    {
+        "file_name": "imd_heavy_rain_services_6pages.pdf",
+        "documents_loaded": 6,
+        "total_characters": 5604,
+        "inspection_file": "data\\processed\\imd_heavy_rain_services_6pages.md",
+        "pages": [
+            {
+                "page_number": 1,
+                "characters": 1113,
+                "method": "Tesseract OCR",
+                "quality_flags": [
+                    "LOW_TEXT",
+                    "OCR_USED"
+                ]
+            },
+            {
+                "page_number": 2,
+                "characters": 761,
+                "method": "Tesseract OCR",
+                "quality_flags": [
+                    "LOW_TEXT",
+                    "OCR_USED"
+                ]
+            },
+            {
+                "page_number": 3,
+                "characters": 730,
+                "method": "Tesseract OCR",
+                "quality_flags": [
+                    "LOW_TEXT",
+                    "OCR_USED"
+                ]
+            },
+            {
+                "page_number": 4,
+                "characters": 779,
+                "method": "Tesseract OCR",
+                "quality_flags": [
+                    "LOW_TEXT",
+                    "OCR_USED"
+                ]
+            },
+            {
+                "page_number": 5,
+                "characters": 1572,
+                "method": "Tesseract OCR",
+                "quality_flags": [
+                    "LOW_TEXT",
+                    "OCR_USED"
+                ]
+            },
+            {
+                "page_number": 6,
+                "characters": 649,
+                "method": "Tesseract OCR",
+                "quality_flags": [
+                    "LOW_TEXT",
+                    "OCR_USED"
+                ]
+            }
+        ],
+        "status": "SUCCESS"
+    },
+    {
+        "file_name": "imd_urban_met_about.pdf",
+        "documents_loaded": 3,
+        "total_characters": 5783,
+        "inspection_file": "data\\processed\\imd_urban_met_about.md",
+        "pages": [
+            {
+                "page_number": 1,
+                "characters": 2051,
+                "method": "PyPDFLoader",
+                "quality_flags": []
+            },
+            {
+                "page_number": 2,
+                "characters": 2330,
+                "method": "PyPDFLoader",
+                "quality_flags": []
+            },
+            {
+                "page_number": 3,
+                "characters": 1402,
+                "method": "PyPDFLoader",
+                "quality_flags": []
+            }
+        ],
+        "status": "SUCCESS"
+    },
+    {
+        "file_name": "ndma_sachet_dos_donts.txt",
+        "documents_loaded": 1,
+        "total_characters": 1013,
+        "inspection_file": "data\\processed\\ndma_sachet_dos_donts.md",
+        "pages": [
+            {
+                "page_number": null,
+                "characters": 1013,
+                "method": "TextLoader",
+                "quality_flags": []
+            }
+        ],
+        "status": "SUCCESS"
+    }
+]

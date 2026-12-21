@@ -1,0 +1,17 @@
+RAINFALL CLASSIFICATION
+
+| Category 24 hour rainfall over
+a station ending at
+0830 hours IST
+Gane Rar [28-185 mm
+_Reawyrain [SATS mm
+
+CATEGORY OF RAIN SPELL
+
+Category Range of daily Rainfall
+of a station
+Moderate spell 1-2 cm/fhour
+Intense spell 2-3 cm/fhour
+Very Intense spell 3-5 cm/fhour
+Extremely Intense spell 9-10 cm/fhour
+Cloud Burst(CB) > 10 cm/fhour
