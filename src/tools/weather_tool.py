@@ -58,15 +58,7 @@ def get_current_weather(location: str) -> dict:
     }
 
 if __name__ == "__main__":
-    response = requests.get(
-        BASE_URL,
-        params={
-            "q": "Pune",
-            "appid": API_KEY,
-            "units": "metric"
-        },
-        timeout=15
-    )
+    result = get_current_weather("Mumbai")
+    print("\nCurrent Weather:")
+    print(result)
 
-    print("Status code:", response.status_code)
-    print("API response:", response.json())
