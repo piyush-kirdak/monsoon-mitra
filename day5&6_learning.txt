@@ -1,0 +1,36 @@
+Before we continue, understand this distinction:
+Technology	Main responsibility
+
+
+1.PyPDFLoader ->	Extract existing PDF text
+2.PyMuPDF	->Render PDF pages as images
+3.Tesseract ->	Recognize text in images
+4.OpenCV ->	Improve image quality before OCR
+5.Vision LLM ->	Interpret visual information and diagrams
+
+
+v2 :Tesseract: Intro of opencv 
+- Higher DPI can improve character recognition.
+- Thresholding can improve text contrast.
+- Neither guarantees accurate table or diagram extraction.
+
+
+Why did we use OpenCV before Tesseract in V2?
+--->  To preprocess images and improve text visibility for OC
+
+
+
+Intiallize orginal doc ingestion :
+1. Loader: Reads a source document and converts it into LangChain Document objects.
+2. Metadata: Stores information about a document, such as its source and page number.
+3. Data quality: Checks whether extracted text is empty, suspiciously short, or needs manual review.
+
+Final Day 6 results
+Validation	Experiment A	Experiment B
+Chunk size  	500        	1000
+Overlap	      50	        150
+Documents	    13	         13
+Chunks	      29	         16
+Vectors	      29	         16
+Dimensions	 1024	        1024
+Metadata	  Passed	     Passed

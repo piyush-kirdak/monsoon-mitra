@@ -1,0 +1,9 @@
+User question	                                             Expected action
+What is the current temperature in Pune?	                  Weather tool
+What should pedestrians do during flooding? 	                    RAG
+What precautions should I take during heavy  rainfall?	          RAG
+What is the current humidity in Mumbai?	Wea ther tool           Weather tools
+What is the weather, and what precautions should I take?      	Both tools
+
+
+
