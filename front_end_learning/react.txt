@@ -1,0 +1,58 @@
+What is a linter?
+-->A linter checks your JavaScript/React 
+code and warns you about common mistakes,
+ coding problems, and style issues.
+
+
+File	Purpose:
+main.jsx->	Entry point of React
+App.jsx	->Main UI component
+App.css	->Styling for the App component
+
+
+
+Mini React lesson 1: What is a component?
+A React component is a reusable piece of UI.
+
+For example:
+- Navbar = one component
+- Weather card = one component
+- Chat interface = one component
+A component is usually a JavaScript function that returns JSX.
+
+
+
+Mini React lesson — What did we create?
+- function WeatherCard() — creates a React component.
+- return() — describes what appears on the screen.
+- export default — makes the component available to other files.
+
+
+Props allow us to pass data from one React component to another.
+
+For example, instead of creating separate components 
+for temperature, humidity and wind, we can
+ create one reusable WeatherCard and
+  pass different values to it.
+
+
+
+
+
+Why do we use Props?
+Props allow a parent component to send data to a child component.
+
+In our Monsoon Mitra project:
+-->Parent component: App.jsx
+-->Child component: WeatherCard.jsx
+
+We'll use it to build the interactive AI question box for Monsoon Mitr::
+
+React State (useState)
+Imagine a user types this question:
+
+"What precautions should I take during heavy rainfall?"
+
+React needs to remember what the user typed. That's where State comes in.
+
+
